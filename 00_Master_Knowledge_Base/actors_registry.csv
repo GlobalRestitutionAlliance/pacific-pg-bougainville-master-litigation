@@ -1,0 +1,10 @@
+actor_id,actor_name,actor_type,era,notes
+PG-A-01,Government of Papua New Guinea,State,1975-present,Administering state; referendum ratification pending
+PG-A-02,Papua New Guinea Defence Force,Military,1989-2000s,Deployed during the Bougainville conflict
+PG-A-03,Bougainville Copper Ltd / Rio Tinto,Corporation,1964-1989,Panguna mine operator; landowner disputes
+PG-A-04,Autonomous Bougainville Government (ABG),Self-governing institution,2005-present,Represents the self-determination claimant
+PG-A-05,Bougainville Revolutionary Army (BRA),Non-state armed group,1988-1990s,Independence claimant (Mekamui movement)
+PG-A-06,Australia (colonial administrator),State,1920-1975,Mandate and trust territory administration
+PG-A-07,Germany (colonial administrator),State,1886-1920,Bougainville part of German New Guinea
+PG-A-08,Japan (wartime occupant),State,1942-1945,Occupation during WWII
+PG-A-09,United Nations / regional facilitators,International body,1997-2001,Peace process facilitation
